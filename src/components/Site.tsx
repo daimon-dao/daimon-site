@@ -214,9 +214,15 @@ export function Site({ copy }: { copy: SiteCopy }) {
                       {current && <span className="sr-only"> — {copy.ui.currentStage}</span>}
                     </h3>
                     <ul className="mt-4 space-y-2 text-fg/85">
-                      {stage.text.split(" · ").map((t) => (
-                        <li key={t}>{t}</li>
-                      ))}
+                      {stage.text.split(" · ").map((t, n) => {
+                        const link = stage.links?.[n];
+                        return (
+                          <li key={t}>
+                            {t}
+                            {link && <ArrowLink className="mt-1" link={link} lang={lang} />}
+                          </li>
+                        );
+                      })}
                     </ul>
                   </li>
                 );

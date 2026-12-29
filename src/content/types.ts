@@ -40,6 +40,8 @@ export interface Stage {
   label: string;
   /** Items separated by " · " in the source; the page renders them as a list. */
   text: string;
+  /** Optional link under an item, keyed by the item's position in `text` (0-based). */
+  links?: Partial<Record<number, LinkItem>>;
 }
 
 export interface FaqItem {
