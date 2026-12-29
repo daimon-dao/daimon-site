@@ -120,15 +120,17 @@ export const en: SiteCopy = {
     stages: [
       {
         label: "Done",
-        text: "external audit concluded and published · contracts frozen · two full rehearsals, the second on a public chain · deployed on BNB Smart Chain mainnet, every contract verified · the guardian: two signatures out of three, purely negative powers, expiring 36 months after launch",
+        text: "external audit concluded and published · contracts frozen · two full rehearsals, the second on a public chain · deployed on BNB Smart Chain mainnet, every contract verified · the guardian: two signatures out of three, purely negative powers, expiring 36 months after launch · migration closed on 28 December 2026: DMX no longer converts to DMN",
+        links: { 5: { label: "The migration contract", href: links.migrationContract } },
       },
       {
         label: "Now",
-        text: "the migration window is open: DMX converts 1:1 into DMN until 28 December 2026, 01:08 UTC, as written in the contract",
+        text: "the first public vote is in force: since 29 November 2026, the revenue share of the fees goes 60% to stakers and 40% to the treasury · nothing leaves the treasury without another public vote and seven days of waiting",
+        links: { 0: { label: "The proposal", href: links.g1Proposal } },
       },
       {
         label: "Next",
-        text: "the treasury begins to accumulate, by vote · service modules, each audited independently before deployment",
+        text: "service modules, each audited independently before deployment",
       },
     ],
     current: 1,

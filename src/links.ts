@@ -50,6 +50,12 @@ export const links = {
   /** Section 4 — "The contracts themselves": the DMN token on BscScan (BNB Smart Chain mainnet). */
   contracts: "https://bscscan.com/token/0x160864F9945C52063A7c9f5dcd57C0C89eacbE6a",
 
+  /** Section 5 — "migration closed": the Migration contract on BscScan (BNB Smart Chain mainnet). */
+  migrationContract: "https://bscscan.com/address/0x76368b60514b145617385847aCFF7b7EA9764725",
+
+  /** Section 5 — "the first public vote": the G1 proposal. */
+  g1Proposal: `${BLOB}/docs/G1_PROPOSAL.md`,
+
   /** FAQ and footer — terms and disclaimer, v0.3. */
   terms: {
     en: `${BLOB}/docs/DISCLAIMER_TERMS_v0.3_EN.md`,
