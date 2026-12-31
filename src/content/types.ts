@@ -29,7 +29,7 @@ export interface Proof {
   icon: ProofIconName;
 }
 
-/** One of the rules nobody can change, shown as a big number. */
+/** One of the rules written in the code, shown as a big number. */
 export interface Constant {
   value: string;
   unit?: string;

@@ -1,6 +1,6 @@
 // English copy — the reference version.
-// Source: docs/VETRINA_TESTI.md in the contracts repo, "EN — the page". Verbatim,
-// except the constants band and the FAQ questions, which are new strings.
+// Source: docs/VETRINA_TESTI.md in the contracts repo, "EN — the page".
+// Later edits are made here.
 import { links } from "@/links";
 import { sections } from "./sections";
 import type { SiteCopy } from "./types";
@@ -17,7 +17,7 @@ export const en: SiteCopy = {
     language: "Language",
     theme: "Toggle light or dark theme",
     footerLinks: "Footer links",
-    constants: "The rules nobody can change",
+    constants: "The rules written in the code",
     currentStage: "current stage",
   },
   nav: [
@@ -31,7 +31,7 @@ export const en: SiteCopy = {
     title: "Daimon",
     tagline: "A protocol nobody owns.",
     lead:
-      "It has no owner, no administrator, and no minting function. Fees flow to the people who hold and stake. Every parameter can be changed only by a public vote followed by seven days in the open — by anyone, including the people who built it, or by no one at all.",
+      "It has no owner, no administrator, and no minting function. Fees go to those who hold, to those who stake, and to a treasury that only a vote can open. Every parameter, and the token's own code, can be changed only by a public vote followed by seven days in the open — by anyone, including the people who built it, or by no one at all.",
     sub: "It does not promise returns. It guarantees rules.",
     ctaApp: { label: "Launch app", href: links.app },
     ctaPaper: { label: "Read the protocol paper", href: links.protocolPaper },
@@ -64,7 +64,7 @@ export const en: SiteCopy = {
     ],
     readings: [
       {
-        text: "**It apportions rather than accumulates.** Fees redistribute to holders, rewards flow to those who lock, supply is burned rather than hoarded. Nothing is set aside for anyone.",
+        text: "**It gives each their share.** Part of the fees goes to holders, part to those who lock, part to a treasury governed by vote, and part is kept to buy back and burn supply. No share is reserved for an owner or for the team.",
       },
       {
         text: "**Socrates — a restraint, not a command.** His *daimonion* never told him what to do; it only stopped him. The timelock has no opinion about the proposal passing through it: its entire contribution is a refusal conditioned on time.",
@@ -74,7 +74,7 @@ export const en: SiteCopy = {
         text: "**Plato — the guide is chosen before the question arises.** Voting power is measured at the last block sealed before a proposal was created. Influence bought afterwards, even in the same block, counts for nothing.",
       },
       {
-        text: "**Heraclitus — twice.** *Character is destiny*: there is no authority above the protocol, only one role, held by a contract that executes what the community already decided. And *everything flows*: a handful of constraints can never change — no mint, a floor of 21 billion, a fee ceiling, a mandatory delay — precisely so that everything else can. The fees can move because a ceiling exists that cannot.",
+        text: "**Heraclitus — twice.** *Character is destiny*: there is no authority above the protocol, only one role, held by a contract that executes what the community already decided. And *everything flows*: a few limits are written into the code itself — no minting, a floor of 21 billion, a fee ceiling, a mandatory delay — so that everything else can move between them. No setting reaches them. Changing the token's limits would take new code, a public vote and seven days in the open.",
       },
     ],
     more: {
@@ -94,7 +94,7 @@ export const en: SiteCopy = {
       },
       {
         icon: "frozen",
-        text: "**Contracts frozen, 203 tests.** The deployed code is byte-identical to the audited tag, and every contract is verified on BscScan and Sourcify. The test suite runs on every commit, and the diff against that tag is verified empty before anything is published.",
+        text: "**Contracts frozen, 203 tests.** The deployed code is byte-identical to the audited tag, and every contract is verified on BscScan and Sourcify. The test suite is public and anyone can run it, and the diff against that tag is verified empty before anything is published.",
         link: { label: "The repository and the tag", href: links.repositoryTag },
       },
       {
@@ -149,7 +149,7 @@ export const en: SiteCopy = {
       {
         question: "Who can help me if something goes wrong?",
         answer:
-          "Nobody can change the rules against you, and nobody can intervene to help you either — no support desk can reverse a transaction or recover a lost key.",
+          "The rules change only through a public vote and seven days of waiting. Nobody can step in to help you: no support desk can reverse a transaction or recover a lost key.",
       },
       {
         question: "Is the code safe?",
@@ -171,6 +171,6 @@ export const en: SiteCopy = {
     official:
       "**The only official address is daimon.money. The app lives at app.daimon.money. Anything else is not us.**",
     disclaimer:
-      'Daimon is experimental open-source software provided "as is", without warranties. Nothing here is an offer, a solicitation, or financial advice. You interact directly with immutable contracts on a public blockchain, at your own risk. Digital assets can lose all value. Where this page and the deployed code disagree, the code is the only authority.',
+      'Daimon is experimental open-source software provided "as is", without warranties. Nothing here is an offer, a solicitation, or financial advice. You interact directly with smart contracts on a public blockchain, at your own risk. Digital assets can lose all value. Where this page and the deployed code disagree, the code is the only authority.',
   },
 };

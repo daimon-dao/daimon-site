@@ -69,7 +69,7 @@ export function Site({ copy }: { copy: SiteCopy }) {
           </Container>
         </section>
 
-        {/* The rules nobody can change */}
+        {/* The rules written in the code */}
         <section aria-label={copy.ui.constants} className="border-y border-line bg-bg-deep">
           <Container className="py-12 md:py-16">
             <ul className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-6">

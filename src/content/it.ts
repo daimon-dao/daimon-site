@@ -1,6 +1,6 @@
 // Italian copy — courtesy version; English (en.ts) is the reference.
-// Source: docs/VETRINA_TESTI.md in the contracts repo, "IT — la pagina". Verbatim,
-// except the constants band and the FAQ questions, which are new strings.
+// Source: docs/VETRINA_TESTI.md in the contracts repo, "IT — la pagina".
+// Later edits are made here.
 import { links } from "@/links";
 import { sections } from "./sections";
 import type { SiteCopy } from "./types";
@@ -17,7 +17,7 @@ export const it: SiteCopy = {
     language: "Lingua",
     theme: "Cambia tema chiaro o scuro",
     footerLinks: "Collegamenti a piè di pagina",
-    constants: "Le regole che nessuno può cambiare",
+    constants: "Le regole scritte nel codice",
     currentStage: "fase attuale",
   },
   nav: [
@@ -31,7 +31,7 @@ export const it: SiteCopy = {
     title: "Daimon",
     tagline: "Un protocollo che non appartiene a nessuno.",
     lead:
-      "Non ha un proprietario, non ha un amministratore, non ha una funzione di emissione. Le commissioni vanno a chi detiene e a chi mette in staking. Ogni parametro può essere cambiato solo da un voto pubblico seguito da sette giorni allo scoperto — da chiunque, incluse le persone che l'hanno costruito, oppure da nessuno.",
+      "Non ha un proprietario, non ha un amministratore, non ha una funzione di emissione. Le commissioni vanno a chi detiene, a chi mette in staking e a una treasury che solo un voto può aprire. Ogni parametro, e il codice stesso del token, può essere cambiato solo da un voto pubblico seguito da sette giorni allo scoperto — da chiunque, incluse le persone che l'hanno costruito, oppure da nessuno.",
     sub: "Non promette rendimenti. Garantisce regole.",
     ctaApp: { label: "Apri l'app", href: links.app },
     ctaPaper: { label: "Leggi il protocol paper", href: links.protocolPaper },
@@ -64,7 +64,7 @@ export const it: SiteCopy = {
     ],
     readings: [
       {
-        text: "**Spartisce invece di accumulare.** Le commissioni ridistribuiscono a chi detiene, i reward affluiscono a chi blocca, la supply viene bruciata invece che accantonata. Nulla è messo da parte per nessuno.",
+        text: "**Assegna a ciascuno la sua parte.** Una parte delle commissioni va a chi detiene, una a chi blocca, una a una treasury governata dal voto, e una è riservata a ricomprare e bruciare supply. Nessuna quota è riservata a un proprietario o al team.",
       },
       {
         text: "**Socrate — un freno, non un comando.** Il suo *daimonion* non gli diceva mai cosa fare; lo fermava soltanto. Il timelock non ha alcuna opinione sulla proposta che gli passa attraverso: il suo intero contributo è un rifiuto condizionato dal tempo.",
@@ -74,7 +74,7 @@ export const it: SiteCopy = {
         text: "**Platone — la guida è scelta prima che sorga la questione.** Il potere di voto è misurato all'ultimo blocco sigillato prima che la proposta esistesse. L'influenza comprata dopo, anche nello stesso blocco, non conta nulla.",
       },
       {
-        text: "**Eraclito — due volte.** *Il carattere è destino*: non esiste autorità sopra il protocollo, esiste un solo ruolo e lo detiene un contratto che esegue ciò che la community ha già deciso. E *tutto scorre*: poche cose non potranno mai cambiare — nessuna emissione, un floor di 21 miliardi, un tetto delle fee, un ritardo obbligatorio — proprio perché tutto il resto possa farlo. Le commissioni possono muoversi perché esiste un tetto che non si muove.",
+        text: "**Eraclito — due volte.** *Il carattere è destino*: non esiste autorità sopra il protocollo, esiste un solo ruolo e lo detiene un contratto che esegue ciò che la community ha già deciso. E *tutto scorre*: pochi limiti sono scritti nel codice stesso — nessuna emissione, un floor di 21 miliardi, un tetto delle fee, un ritardo obbligatorio — perché tutto il resto possa muoversi al loro interno. Nessuna impostazione li tocca. Per cambiare quelli del token servirebbero un codice nuovo, un voto pubblico e sette giorni allo scoperto.",
       },
     ],
     more: {
@@ -94,7 +94,7 @@ export const it: SiteCopy = {
       },
       {
         icon: "frozen",
-        text: "**Contratti congelati, 203 test.** Il codice deployato è identico byte per byte al tag auditato, e ogni contratto è verificato su BscScan e Sourcify. La suite di test gira a ogni commit, e la differenza rispetto a quel tag viene verificata vuota prima di ogni pubblicazione.",
+        text: "**Contratti congelati, 203 test.** Il codice deployato è identico byte per byte al tag auditato, e ogni contratto è verificato su BscScan e Sourcify. La suite di test è pubblica e chiunque può eseguirla, e la differenza rispetto a quel tag viene verificata vuota prima di ogni pubblicazione.",
         link: { label: "Il repository e il tag", href: links.repositoryTag },
       },
       {
@@ -149,7 +149,7 @@ export const it: SiteCopy = {
       {
         question: "Chi può aiutarmi se qualcosa va storto?",
         answer:
-          "Nessuno può cambiare le regole contro di voi, e nessuno può intervenire per aiutarvi: non esiste un'assistenza che annulli una transazione o recuperi una chiave persa.",
+          "Le regole cambiano solo con un voto pubblico e sette giorni di attesa. Nessuno può intervenire per aiutarvi: non esiste un'assistenza che annulli una transazione o recuperi una chiave persa.",
       },
       {
         question: "Il codice è sicuro?",
@@ -171,6 +171,6 @@ export const it: SiteCopy = {
     official:
       "**L'unico indirizzo ufficiale è daimon.money. L'app vive su app.daimon.money. Qualsiasi altra cosa non siamo noi.**",
     disclaimer:
-      'Daimon è software sperimentale open source fornito "così com\'è", senza garanzie. Nulla qui è un\'offerta, una sollecitazione o una consulenza finanziaria. Interagite direttamente con contratti immutabili su una blockchain pubblica, a vostro rischio. Gli asset digitali possono perdere tutto il loro valore. Dove questa pagina e il codice distribuito non concordano, l\'unica autorità è il codice.',
+      'Daimon è software sperimentale open source fornito "così com\'è", senza garanzie. Nulla qui è un\'offerta, una sollecitazione o una consulenza finanziaria. Interagite direttamente con smart contract su una blockchain pubblica, a vostro rischio. Gli asset digitali possono perdere tutto il loro valore. Dove questa pagina e il codice distribuito non concordano, l\'unica autorità è il codice.',
   },
 };
