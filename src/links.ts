@@ -56,10 +56,10 @@ export const links = {
   /** Section 5 — "the first public vote": the G1 proposal. */
   g1Proposal: `${BLOB}/docs/G1_PROPOSAL.md`,
 
-  /** FAQ and footer — terms and disclaimer, v0.3. */
+  /** FAQ and footer — terms and disclaimer, v0.4. */
   terms: {
-    en: `${BLOB}/docs/DISCLAIMER_TERMS_v0.3_EN.md`,
-    it: `${BLOB}/docs/DISCLAIMER_TERMS_v0.3_IT.md`,
+    en: `${BLOB}/docs/DISCLAIMER_TERMS_v0.4_EN.md`,
+    it: `${BLOB}/docs/DISCLAIMER_TERMS_v0.4_IT.md`,
   },
 
   /** Footer — source and social. */
