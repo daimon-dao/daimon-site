@@ -74,7 +74,7 @@ export const it: SiteCopy = {
         text: "**Platone — la guida è scelta prima che sorga la questione.** Il potere di voto è misurato all'ultimo blocco sigillato prima che la proposta esistesse. L'influenza comprata dopo, anche nello stesso blocco, non conta nulla.",
       },
       {
-        text: "**Eraclito — due volte.** *Il carattere è destino*: non esiste autorità sopra il protocollo, esiste un solo ruolo e lo detiene un contratto che esegue ciò che la community ha già deciso. E *tutto scorre*: pochi limiti sono scritti nel codice stesso — nessuna emissione, un floor di 21 miliardi, un tetto delle fee, un ritardo obbligatorio — perché tutto il resto possa muoversi al loro interno. Nessuna impostazione li tocca. Per cambiare quelli del token servirebbero un codice nuovo, un voto pubblico e sette giorni allo scoperto.",
+        text: "**Eraclito — due volte.** *Il carattere è destino*: nessuno governa il protocollo dall'alto: il solo ruolo che può cambiarlo è di un contratto, che esegue ciò che la community ha già deciso. Un guardian può solo bloccare: mettere in pausa il token o annullare una decisione, fino al 2029. Non può spostare fondi, cambiare una regola né approvare qualcosa. E *tutto scorre*: pochi limiti sono scritti nel codice stesso — nessuna emissione, un floor di 21 miliardi, un tetto delle fee, un ritardo obbligatorio — perché tutto il resto possa muoversi al loro interno. Nessuna impostazione li tocca. Per cambiare quelli del token servirebbero un codice nuovo, un voto pubblico e sette giorni allo scoperto.",
       },
     ],
     more: {

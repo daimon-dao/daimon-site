@@ -74,7 +74,7 @@ export const en: SiteCopy = {
         text: "**Plato — the guide is chosen before the question arises.** Voting power is measured at the last block sealed before a proposal was created. Influence bought afterwards, even in the same block, counts for nothing.",
       },
       {
-        text: "**Heraclitus — twice.** *Character is destiny*: there is no authority above the protocol, only one role, held by a contract that executes what the community already decided. And *everything flows*: a few limits are written into the code itself — no minting, a floor of 21 billion, a fee ceiling, a mandatory delay — so that everything else can move between them. No setting reaches them. Changing the token's limits would take new code, a public vote and seven days in the open.",
+        text: "**Heraclitus — twice.** *Character is destiny*: nobody governs the protocol from above: the only role that can change it is held by a contract, which executes what the community already decided. A guardian can only block: pause the token or cancel a decision, until 2029. It cannot move funds, change a rule, or approve anything. And *everything flows*: a few limits are written into the code itself — no minting, a floor of 21 billion, a fee ceiling, a mandatory delay — so that everything else can move between them. No setting reaches them. Changing the token's limits would take new code, a public vote and seven days in the open.",
       },
     ],
     more: {
